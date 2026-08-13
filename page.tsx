@@ -1,2 +1,4 @@
-import { Kiosk } from '@/components/kiosk'
-export default function Page() { return <Kiosk view="sign-in" /> }
+import { Admin } from '@/components/admin'
+export default function Page() { return <Admin view="admins" /> }
+
+  
